@@ -1,0 +1,34 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "url": "https://context7.com/ysskrishna/osc7577",
+  "projectTitle": "osc7577",
+  "description": "Zero-dependency Python library and CLI for the OSC 7577 Program Resume Protocol: tell the terminal how to bring a CLI, REPL or coding agent back after a restart, with the spec's token hash (mac), a terminal-side verifier and a Claude Code hook.",
+  "excludeFolders": [
+    "archive",
+    "archived",
+    "old",
+    "deprecated",
+    "legacy",
+    "tests",
+    ".github"
+  ],
+  "excludeFiles": [
+    "CHANGELOG.md",
+    "changelog.md",
+    "LICENSE.md",
+    "license.md",
+    "CODE_OF_CONDUCT.md",
+    "NEWS.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "AGENTS.md"
+  ],
+  "rules": [
+    "Install with pip install osc7577 (Python 3.11+) and import from osc7577: report, clear, supported, scrub_env, encode, verify.",
+    "report() and clear() do nothing and return False unless the terminal set OSC7577_TOKEN; check supported() first if you need to know.",
+    "The first argv element must be an absolute path or a bare command name, and cwd must be an absolute path; otherwise report() sends a clear and raises ReportError.",
+    "Call clear() on a normal quit so the terminal does not resume a program the user closed on purpose.",
+    "Start child processes with env=scrub_env() so they cannot see the token or report commands in your place.",
+    "Never print or log OSC7577_TOKEN."
+  ]
+}
