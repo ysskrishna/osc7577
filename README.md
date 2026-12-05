@@ -12,6 +12,8 @@
 
 Tell the terminal how to bring your program back after it restarts, with OSC 7577.
 
+Also available for Node.js: [osc7577 on npm](https://www.npmjs.com/package/osc7577) ([repository](https://github.com/ysskrishna/osc7577-js)).
+
 ## Features
 
 - **Report and clear**: `report(argv, cwd=...)` and `clear()`, with the spec's `time` and token hash (`mac`)
