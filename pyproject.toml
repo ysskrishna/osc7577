@@ -1,6 +1,6 @@
 [project]
 name = "osc7577"
-version = "0.1.0"
+version = "1.0.0"
 description = "Tell the terminal how to resume your program, with OSC 7577 (Program Resume Protocol)."
 readme = "README.md"
 requires-python = ">=3.11"
