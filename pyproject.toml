@@ -22,19 +22,30 @@ classifiers = [
   "Topic :: Software Development :: Libraries :: Python Modules",
   "Typing :: Typed",
 ]
-keywords = ["osc", "osc7577", "terminal", "resume", "session", "claude-code"]
+keywords = [
+  "osc",
+  "osc7577",
+  "terminal",
+  "resume",
+  "session",
+  "cli",
+  "claude-code",
+]
 dependencies = []
 
 [project.scripts]
 osc7577 = "osc7577.__main__:main"
 
 [dependency-groups]
-dev = ["pytest"]
+dev = [
+  "pytest",
+]
 
 [project.urls]
 Homepage = "https://github.com/ysskrishna/osc7577"
 Repository = "https://github.com/ysskrishna/osc7577.git"
 Issues = "https://github.com/ysskrishna/osc7577/issues"
+Changelog = "https://github.com/ysskrishna/osc7577/blob/main/CHANGELOG.md"
 
 [build-system]
 requires = ["hatchling"]
