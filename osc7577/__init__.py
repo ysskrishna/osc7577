@@ -11,4 +11,4 @@ __all__ = [
     "clear", "report", "scrub_env", "supported",
     "Ignored", "Rejected", "Report", "verify",
 ]
-__version__ = "0.1.0"
+__version__ = "1.0.0"
